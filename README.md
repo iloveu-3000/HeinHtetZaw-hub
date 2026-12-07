@@ -1,161 +1,74 @@
-<h1 align="center">Hi, I'm Hein Htet Zaw</h1>
+# Hi, I'm Hein Htet Zaw 👋
 
-<h3 align="center">
-  Cybersecurity-Focused Developer | Python Security Scripting | Web Security | Secure Systems
-</h3>
+**Network & IT Support Engineer** · Computer Science graduate · Bangkok, Thailand
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=850&lines=Cybersecurity+%26+Ethical+Hacking;Web+Application+Security;Python+Security+Automation;Network+Reconnaissance+%26+Analysis;Building+Secure+and+Reliable+Systems" alt="Typing SVG" />
-</p>
+I'm a Computer Science graduate from the University of Sunderland, looking for my first role in IT support, NOC or network engineering. I'm studying for the CCNA and building networks in Cisco Packet Tracer.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HeinHtetZaw-hub&label=Profile%20Views&color=6A5ACD&style=flat" alt="Profile Views" />
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_my_website-0F766E?style=for-the-badge)](https://portfolio.paulwalkerla002.workers.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hein_Htet_Zaw-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hein-htet-zaw4037)
+[![Email](https://img.shields.io/badge/Email-heinhtetzaw4037%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heinhtetzaw4037@gmail.com)
 
 ---
 
-## 🧠 About Me
+## 🎯 What I'm looking for
 
-I'm **Hein Htet Zaw**, a cybersecurity-focused developer from **Myanmar**.
+- **IT support / help desk**
+- **NOC** (network operations centre)
+- **Junior network engineer / network support**
 
-My work and learning are focused on **ethical hacking, web application security, network security, Linux, and Python-based security automation**. I enjoy understanding how systems work, how vulnerabilities appear, and how secure systems can be designed, tested, and defended.
+I'm from Myanmar and based in Bangkok. I'm open to on-site, hybrid and remote roles.
 
-- 🛡️ Focused on **Cybersecurity, Ethical Hacking, and Secure Systems**
-- 🐍 Using **Python** for automation, scripting, and security tooling
-- 🌐 Working with **React, JavaScript, HTML, and CSS**
-- 🔍 Interested in **reconnaissance, vulnerability assessment, and web security**
-- 🧪 Practicing with security tools, labs, and real-world security concepts
-- 📫 Contact: **paulwalkerla002@gmail.com**
+## 🎓 Education
 
----
+- **BSc (Hons) Computer Science, First Class Honours**, University of Sunderland (2026)
+- **Pearson BTEC Level 5 HND in Computing**, Merit (2025): 9 Distinctions, including Networking, Security and Information Security Management
+- **CCNA** (Cisco Certified Network Associate): studying now
 
-## 🛡️ Cybersecurity Focus Areas
+I started in Electrical Power Engineering and moved into IT in 2023. I'd like to join a team where I can help people, solve problems and keep learning.
 
-| Skill Area | Proficiency |
-|---|---|
-| Web Application Security | 🟦🟦🟦🟦🟦🟦🟦🟦⬜⬜ 80% |
-| Network Reconnaissance | 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ 70% |
-| Vulnerability Assessment | 🟨🟨🟨🟨🟨🟨🟨⬜⬜⬜ 70% |
-| Linux Security | 🟦🟦🟦🟦🟦🟦🟦🟦⬜⬜ 80% |
-| Python Security Scripting | 🟪🟪🟪🟪🟪🟪🟪🟪⬜⬜ 80% |
-| OWASP Top 10 | 🟧🟧🟧🟧🟧🟧🟧⬜⬜⬜ 70% |
-| Burp Suite Workflow | 🟥🟥🟥🟥🟥🟥🟥⬜⬜⬜ 70% |
-| Packet Analysis | 🟨🟨🟨🟨🟨🟨⬜⬜⬜⬜ 60% |
-| Secure Coding | 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ 70% |
+## 🛠️ Skills
 
----
+| Area | Skills | Where I learned them |
+|---|---|---|
+| Networking | TCP/IP, subnetting, VLANs, routing, OSPF, switching, DHCP, DNS, NAT, ACLs | HND Networking unit (Distinction), Cybrary courses, CCNA study, Packet Tracer labs |
+| Systems | Windows, Linux, Active Directory, cloud basics | My studies, Cybrary command-line courses, AWS Academy |
+| IT support | Troubleshooting, technical support, help desk support | HND, IT Starter course |
+| Security | Network security, Wireshark | HND Security units (Distinction), ethical hacking courses |
 
-## ⚔️ Security Toolchain
+**Tools:** Cisco Packet Tracer, Wireshark, Git. I have also used Python, Bash, HTML, CSS and JavaScript.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
-</p>
+## 🧪 Lab work
 
----
+### [Small office network with VLANs, OSPF and NAT](https://portfolio.paulwalkerla002.workers.dev/projects/small-office-network/)
 
-## 💻 Programming & Development Stack
+A head office and branch network in Cisco Packet Tracer. Staff and branch users reach the server and the internet; guests reach the internet only. I typed every command myself and saved the real output of each test.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,react,html,css,js,linux,bash,git,github,vscode" />
-</p>
+- Staff and guest PCs get their addresses from DHCP on the router
+- An access list (ACL) on the router keeps guests away from the server, staff PCs and the branch
+- The branch router joins through OSPF (neighbor state FULL)
+- All PCs reach the internet through NAT with one public address
+- The trunk carries only the VLANs it needs, and unused switch ports are shut down
 
-| Category | Technologies |
-|---|---|
-| Languages | Python, JavaScript, HTML, CSS |
-| Frontend | React |
-| Scripting | Python, Bash |
-| Security | Linux, Nmap, Wireshark, Burp Suite, Metasploit |
-| Version Control | Git, GitHub |
-| Focus Areas | Web Security, Network Security, Ethical Hacking |
+### Troubleshooting notes
 
----
+Faults I set up on purpose in my lab, then found and fixed like real support tickets:
 
-## 🔬 Security Methodology
+- [OSPF neighbor lost](https://portfolio.paulwalkerla002.workers.dev/troubleshooting/ospf-neighbor-lost/)
+- [VLAN missing from a trunk](https://portfolio.paulwalkerla002.workers.dev/troubleshooting/vlan-missing-from-trunk/)
+- [PC in the wrong VLAN](https://portfolio.paulwalkerla002.workers.dev/troubleshooting/wrong-vlan-on-a-port/)
 
-| Phase | Description |
-|---|---|
-| Reconnaissance | Collecting information and understanding the target environment |
-| Scanning & Enumeration | Identifying open ports, services, and possible attack surfaces |
-| Vulnerability Analysis | Reviewing weaknesses, misconfigurations, and security risks |
-| Exploitation Practice | Testing vulnerabilities in legal lab environments |
-| Documentation | Writing clear notes, findings, and technical reports |
-| Mitigation | Learning how to reduce risk and secure systems properly |
+## 📜 Training
 
----
+- **Cybrary** (10 courses, 2024): Network Fundamentals, Network Reference Models, IP Addressing Basics, Network Device Basics, Linux CLI Basics, Linux File System Basics, Windows CLI Basics, and three cryptography courses
+- **AWS Academy**: Cloud Foundations (2025)
+- **Hacker X**: Ethical Hacking and Cybersecurity courses (2025)
+- **Simplilearn**: Ethical Hacking 101, and Introduction to CISSP (2025)
+- **Creatigon**: Web Application Security (2026)
 
-## 🧩 Cybersecurity Roadmap
+See all my certificates on my [portfolio](https://portfolio.paulwalkerla002.workers.dev/certificates/).
 
-| Area | Current Focus |
-|---|---|
-| Networking | TCP/IP, ports, protocols, scanning, enumeration |
-| Linux | Terminal usage, permissions, services, security basics |
-| Python | Automation scripts, security tooling, file and network handling |
-| Web Security | OWASP Top 10, authentication, input validation |
-| Reconnaissance | Information gathering, Nmap scanning, service detection |
-| Traffic Analysis | Wireshark, packets, protocols, request and response flow |
-| Secure Coding | Writing safer frontend and backend logic |
-| Documentation | Security notes, reports, writeups, and project documentation |
+## 🚀 Next
 
----
-
-## 🚀 Current Objectives
-
-- Build practical skills in **ethical hacking and defensive security**
-- Improve **Python scripting for cybersecurity automation**
-- Understand and practice **OWASP Top 10 vulnerabilities**
-- Learn better **network scanning and enumeration techniques**
-- Build cybersecurity-related projects and document my learning
-- Grow toward a professional role in **cybersecurity or security engineering**
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=HeinHtetZaw-hub&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 📌 Projects
-
-I am currently building and improving cybersecurity-focused projects. More repositories will be added as I continue practicing, building, and documenting my work.
-
-| Project Area | Description |
-|---|---|
-| Python Security Tools | Scripts for automation, scanning, and security practice |
-| Network Scanning | Tools and notes related to reconnaissance and enumeration |
-| Web Security Labs | Practice projects focused on common web vulnerabilities |
-| React Security Dashboard | Frontend dashboard ideas for security-related data |
-| Cybersecurity Notes | Documentation, writeups, and learning resources |
-
----
-
-## 📫 Contact
-
-<p align="left">
-  <a href="mailto:paulwalkerla002@gmail.com">
-    <img src="https://img.shields.io/badge/Email-paulwalkerla002%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/HeinHtetZaw-hub">
-    <img src="https://img.shields.io/badge/GitHub-HeinHtetZaw--hub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>Security is not only about finding vulnerabilities — it is about understanding systems, reducing risk, and protecting trust.</b>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:6A5ACD&height=120&section=footer" />
-</p>
+- **Now:** studying for the CCNA and practising networking and security in labs
+- **Next:** a first role in IT support, NOC or network support
+- **Goal:** a career in cyber security
